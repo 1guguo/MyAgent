@@ -1,0 +1,7 @@
+ # 终端1 - 后端
+  cd D:\claudecode\agent-system
+  python -m uvicorn server.main:app --host 0.0.0.0 --port 8000 --reload
+
+  # 终端2 - 前端
+  cd D:\claudecode\agent-system\frontend
+  npm run dev
